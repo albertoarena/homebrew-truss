@@ -1,8 +1,8 @@
 class Truss < Formula
   desc "Structure only: ER diagram (ERD) viewer and schema doctor for live databases"
   homepage "https://trussphp.com"
-  url "https://github.com/albertoarena/laravel-truss/releases/download/v1.16.1/truss.phar"
-  sha256 "6be3cc06fedf9b73f947fc5c3788a2131701de7836a2ae2e55235dfd345fde4a"
+  url "https://github.com/albertoarena/laravel-truss/releases/download/v1.17.0/truss.phar"
+  sha256 "587703feebd708581a01879bf8055b144d503565c1f6a4eb4e1aba791fdc6a52"
   license "MIT"
 
   # PHP is a test dependency only, so installing Truss installs no
